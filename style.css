@@ -1,0 +1,13 @@
+body{
+    background: rgb(55, 89, 90);
+}
+h2,h3{
+    text-transform: uppercase;
+    border-radius: 30px 40px 350px 100px;
+    border-bottom: black 1rem double;
+    width: 50%;
+    cursor:crosshair;
+    color: azure;
+    background-color: cadetblue;
+    padding: 17px;
+}
